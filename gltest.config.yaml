@@ -1,0 +1,5 @@
+# Direct mode needs no network; these entries only name the local prebuilt tree.
+networks:
+  default: localnet
+  localnet:
+    url: http://127.0.0.1:4000/api
